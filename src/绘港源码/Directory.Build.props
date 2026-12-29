@@ -1,0 +1,22 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>14.0</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <NuGetAudit>false</NuGetAudit>
+    <DebugType>none</DebugType>
+    <Deterministic>true</Deterministic>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..'))=/_/PetNest</PathMap>
+    <PetNestBuildRoot>$(MSBuildThisFileDirectory)..\.folio-build\</PetNestBuildRoot>
+    <OutputPath>$(PetNestBuildRoot)bin\$(MSBuildProjectName)\$(Configuration)\</OutputPath>
+    <BaseIntermediateOutputPath>$(PetNestBuildRoot)obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+    <Original>$(MSBuildThisFileDirectory)..\0.34-潮历\</Original>
+    <UseWPF Condition="'$(MSBuildProjectName)' != 'Harbor.Link' and '$(MSBuildProjectName)' != 'PetNest.Tides'">true</UseWPF>
+    <UseSharedCompilation>false</UseSharedCompilation>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(UseWPF)' == 'true'">
+    <Reference Include="$(Original)Application.dll;$(Original)Contracts.dll;$(Original)Domain.dll;$(Original)Providers.dll" />
+  </ItemGroup>
+</Project>

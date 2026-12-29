@@ -1,0 +1,17 @@
+{
+  "id": "example.tide",
+  "version": "1.0.0",
+  "apiRange": 1,
+  "capabilities": [
+    "cards.show"
+  ],
+  "entry": "flashcards",
+  "license": "CC0-1.0",
+  "publisher": "PetNest",
+  "name": "海边小测验",
+  "items": [
+    "从 08:40 开始观察，过了 25 分钟，几点收起笔记本？|09:05。先过 20 分钟到九点，再过 5 分钟。",
+    "三张明信片分别是 A、B、A。有几种图案？|两种。A 出现两次，B 一次。",
+    "用 12 枚贝壳买 3 支一样的铅笔，每支多少枚？|4 枚。12 除以 3 等于 4。"
+  ]
+}

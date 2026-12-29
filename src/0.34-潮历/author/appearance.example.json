@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "example.tide",
+  "version": "1.0.0",
+  "name": "潮汐样例",
+  "renderer": "png",
+  "canvas": [
+    384,
+    384
+  ],
+  "anchor": [
+    0.5,
+    0.94
+  ],
+  "license": "本地使用，发布前请替换为作品实际授权说明",
+  "clips": [
+    {
+      "id": "rest",
+      "name": "待机",
+      "kind": "static",
+      "loop": true,
+      "frames": [
+        {
+          "index": 0,
+          "path": "idle/000.png",
+          "ms": 1000
+        }
+      ]
+    },
+    {
+      "id": "talk",
+      "name": "说话",
+      "kind": "sequence",
+      "loop": true,
+      "frames": [
+        {
+          "index": 0,
+          "path": "talk/000.png",
+          "ms": 100
+        },
+        {
+          "index": 1,
+          "path": "talk/001.png",
+          "ms": 125
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "cue": "idle",
+      "body": "rest"
+    },
+    {
+      "cue": "talk",
+      "body": "talk"
+    }
+  ]
+}

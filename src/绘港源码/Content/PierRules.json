@@ -1,0 +1,300 @@
+{
+  "cracker": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 1
+  },
+  "eggroll": {
+    "kind": "food",
+    "stat": "energy",
+    "delta": 3
+  },
+  "corn": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 2
+  },
+  "soymilk": {
+    "kind": "food",
+    "stat": "satiety",
+    "delta": 3
+  },
+  "lime": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 5
+  },
+  "peach": {
+    "kind": "food",
+    "stat": "satiety",
+    "delta": 4
+  },
+  "sandwich": {
+    "kind": "food",
+    "stat": "energy",
+    "delta": 6
+  },
+  "porridge": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 6
+  },
+  "plum": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 3
+  },
+  "miso": {
+    "kind": "food",
+    "stat": "energy",
+    "delta": 3
+  },
+  "cocoa": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 9
+  },
+  "noodle": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 8
+  },
+  "chowder": {
+    "kind": "food",
+    "stat": "energy",
+    "delta": 12
+  },
+  "salmon": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 10
+  },
+  "pilaf": {
+    "kind": "food",
+    "stat": "energy",
+    "delta": 5
+  },
+  "picnic": {
+    "kind": "food",
+    "stat": "mood",
+    "delta": 13
+  },
+  "spin": {
+    "kind": "toy",
+    "wait": 4
+  },
+  "ring": {
+    "kind": "toy",
+    "stat": "energy",
+    "delta": 1,
+    "wait": 8
+  },
+  "drum": {
+    "kind": "toy",
+    "wait": 22
+  },
+  "maze": {
+    "kind": "toy",
+    "stat": "energy",
+    "delta": 1,
+    "wait": 14
+  },
+  "hoop": {
+    "kind": "toy",
+    "wait": 5
+  },
+  "blocks": {
+    "kind": "toy",
+    "wait": 30
+  },
+  "chess": {
+    "kind": "toy",
+    "stat": "energy",
+    "delta": 2,
+    "wait": 27
+  },
+  "whistle": {
+    "kind": "toy",
+    "stat": "energy",
+    "delta": 3,
+    "wait": 18
+  },
+  "train": {
+    "kind": "toy",
+    "wait": 45
+  },
+  "hammock": {
+    "kind": "toy",
+    "stat": "energy",
+    "delta": 5,
+    "wait": 36
+  },
+  "boat": {
+    "kind": "gift"
+  },
+  "postcard": {
+    "kind": "gift"
+  },
+  "bouquet": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 2
+  },
+  "badge": {
+    "kind": "gift"
+  },
+  "pinwheel": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 2
+  },
+  "stamp": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 1
+  },
+  "bookmark": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 4
+  },
+  "soap": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 7
+  },
+  "pouch": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 5
+  },
+  "shellbox": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 4
+  },
+  "knit": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 10
+  },
+  "snow": {
+    "kind": "gift",
+    "stat": "energy",
+    "delta": 3
+  },
+  "starclock": {
+    "kind": "decor"
+  },
+  "prints": {
+    "kind": "decor"
+  },
+  "pennants": {
+    "kind": "decor"
+  },
+  "skymap": {
+    "kind": "decor"
+  },
+  "globe": {
+    "kind": "decor"
+  },
+  "greenbox": {
+    "kind": "decor"
+  },
+  "jukebox": {
+    "kind": "decor"
+  },
+  "wheat": {
+    "kind": "material"
+  },
+  "milk": {
+    "kind": "material"
+  },
+  "beans": {
+    "kind": "material"
+  },
+  "egg": {
+    "kind": "material"
+  },
+  "berries": {
+    "kind": "material"
+  },
+  "nuts": {
+    "kind": "material"
+  },
+  "ink": {
+    "kind": "material"
+  },
+  "cloth": {
+    "kind": "material"
+  },
+  "clay": {
+    "kind": "material"
+  },
+  "brass": {
+    "kind": "material"
+  },
+  "net": {
+    "kind": "gear",
+    "chance": 30,
+    "routes": [
+      "pier",
+      "park",
+      "alley",
+      "bakery"
+    ],
+    "line": "把找到的零碎往网底一倒，最小的那颗还没一粒米大。"
+  },
+  "case": {
+    "kind": "gear",
+    "chance": 36,
+    "routes": [
+      "valley",
+      "islet",
+      "paper",
+      "bazaar"
+    ],
+    "line": "车在过弯，盒盖里那层软衬刚好把东西托住。"
+  },
+  "chest": {
+    "kind": "gear",
+    "chance": 43,
+    "routes": [
+      "peak",
+      "reef",
+      "station",
+      "loop"
+    ],
+    "line": "回程收拾行李时，箱子的夹层正好剩了个空位。"
+  },
+  "tongs": {
+    "kind": "gear",
+    "chance": 55,
+    "routes": [
+      "pier",
+      "islet",
+      "reef"
+    ],
+    "line": "钳口夹住了缝里的一角，没蹭掉上面的纹路。"
+  },
+  "tube": {
+    "kind": "gear",
+    "chance": 52,
+    "routes": [
+      "alley",
+      "paper",
+      "station"
+    ],
+    "line": "纸页卷着带回来，铺到桌上时，四只角都很齐整。"
+  },
+  "lupe": {
+    "kind": "gear",
+    "chance": 56,
+    "routes": [
+      "park",
+      "valley",
+      "peak"
+    ],
+    "line": "用镜片贴近一看，角落里还刻着一圈细小的字。"
+  }
+}

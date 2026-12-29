@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><UseWindowsForms>true</UseWindowsForms></PropertyGroup>
+  <PropertyGroup>
+    <UnderTest Condition="'$(UnderTest)'==''">$(Original)PetNest.dll</UnderTest>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Panel\PetNest.Harbor.csproj" />
+    <Using Remove="System.Windows.Forms"/>
+    <Using Remove="System.Drawing"/>
+    <Reference Include="$(UnderTest);$(Original)Infrastructure.dll;$(Original)Providers.dll;$(Original)Microsoft.Data.Sqlite.dll;$(Original)SQLitePCLRaw.core.dll;$(Original)SQLitePCLRaw.provider.winsqlite3.dll;$(Original)System.Speech.dll" />
+  </ItemGroup>
+</Project>

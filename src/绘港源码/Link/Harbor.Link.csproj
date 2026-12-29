@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FolioWords.json" LogicalName="FolioWords.json"/>
+    <EmbeddedResource Include="../Content/PierGoods.json" LogicalName="PierGoods.json"/>
+    <EmbeddedResource Include="../Content/PierCourses.json" LogicalName="PierCourses.json"/>
+    <EmbeddedResource Include="../Content/PierJobs.json" LogicalName="PierJobs.json"/>
+    <Compile Remove="ChromeLink.cs;RulesLink.cs;SunLink.cs" />
+    <PackageReference Include="Mono.Cecil" Version="0.11.6" />
+    <ProjectReference Include="../ReleaseStamp/PetNest.ReleaseStamp.csproj" ReferenceOutputAssembly="false"/>
+    <Reference Include="Microsoft.NET.HostModel" HintPath="$(MSBuildBinPath)/Microsoft.NET.HostModel.dll" Private="true"/>
+  </ItemGroup>
+  <Target Name="PrepareReleaseHost" AfterTargets="Build">
+    <Copy SourceFiles="$(AppHostSourcePath)" DestinationFiles="$(TargetDir)windows.apphost"/>
+    <Copy SourceFiles="$(PetNestBuildRoot)bin/PetNest.ReleaseStamp/$(Configuration)/$(TargetFramework)/PetNest.dll"
+          DestinationFiles="$(TargetDir)release.metadata"/>
+  </Target>
+</Project>

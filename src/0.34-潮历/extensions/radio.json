@@ -1,0 +1,18 @@
+{
+  "id": "petnest.radio",
+  "version": "1.0.0",
+  "apiRange": 1,
+  "capabilities": [
+    "town.broadcast"
+  ],
+  "entry": "station",
+  "license": "CC0-1.0",
+  "publisher": "PetNest",
+  "name": "港湾电台",
+  "items": [
+    "港湾早报：今天的潮水退得早，海边的步道已经开放。",
+    "小镇电台：旧书店本周收集大家手绘的书签。",
+    "港口来信：观测台今晚开放，记得带一件外套。"
+  ],
+  "packageHash": "16C63A0F6FBA70885D7A26819032220AEE18E9576EC7CF1A122C391A7D207B35"
+}

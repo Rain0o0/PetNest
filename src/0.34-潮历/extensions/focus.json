@@ -1,0 +1,16 @@
+{
+  "id": "petnest.focus",
+  "version": "1.0.0",
+  "apiRange": 1,
+  "capabilities": [
+    "focus.summary"
+  ],
+  "entry": "calendar",
+  "license": "CC0-1.0",
+  "publisher": "PetNest",
+  "name": "专注日历",
+  "items": [
+    "最近的专注："
+  ],
+  "packageHash": "82B5B3CADB0BA823675210E4CEBA173A1EBD575B6259BB1A8FC73C54122CB672"
+}

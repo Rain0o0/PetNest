@@ -1,0 +1,251 @@
+{
+  "Format": 1,
+  "Version": "0.34.0-alpha.1",
+  "Files": [
+    {
+      "Name": "12-community.md",
+      "Bytes": 5667,
+      "Sha256": "9a561c5e2af9b01e971f1e07eda927d0d52dc495f4024431f8f6b8677e43b480"
+    },
+    {
+      "Name": "13-looks.md",
+      "Bytes": 5653,
+      "Sha256": "ad036a502c36bacd915da08d4d8bfc9cb3f2de3f24eadce1c9ef19cc18dca9ca"
+    },
+    {
+      "Name": "14-routine.md",
+      "Bytes": 5152,
+      "Sha256": "e3ec1d3e901469258eeb2f2ed9867a201dab466c3b6d54a01341372bd88fbd3e"
+    },
+    {
+      "Name": "15-billing.md",
+      "Bytes": 4853,
+      "Sha256": "3689defc7d2a9b8417e357011618ee1639f475b16133cec07dae4932fc1bb6a9"
+    },
+    {
+      "Name": "16-workspace.md",
+      "Bytes": 4100,
+      "Sha256": "ed6264ba3bebad959e587a04dfb6ef2a81c94dd5b8f5bd75822f624fdeaf6ec8"
+    },
+    {
+      "Name": "17-autonomy.md",
+      "Bytes": 3449,
+      "Sha256": "b7f88f4599ea6708ca4261a8ca27f6a9fb4a3c2bc970f3022eeb8580c4c56435"
+    },
+    {
+      "Name": "18-addons.md",
+      "Bytes": 4552,
+      "Sha256": "919d881c13aef4bec30b0fd027a35f8b31b43ecbe9a8e74fffc9d667a799d2f6"
+    },
+    {
+      "Name": "19-deploy.md",
+      "Bytes": 4616,
+      "Sha256": "4c77b670262c1d78d3654fc4881a93f81da4a49c163aedbc870e3bfbbe938b9b"
+    },
+    {
+      "Name": "20-pictures.md",
+      "Bytes": 2868,
+      "Sha256": "8ff98adecc200f135dd05e8d5f0afd29a8ca6ffe35944f51c297a857f39c8eb7"
+    },
+    {
+      "Name": "21-speaking.md",
+      "Bytes": 4881,
+      "Sha256": "56981d93b9066df53bcb4e70389b07a94528ae402f26cea454c6ca4348f41060"
+    },
+    {
+      "Name": "22-local.md",
+      "Bytes": 3187,
+      "Sha256": "0afa641b9e4e027a6b221415065854e3aa01091d34e8bd8a426c7bbaeed5a8a3"
+    },
+    {
+      "Name": "23-play.md",
+      "Bytes": 3795,
+      "Sha256": "ede6e728770c7348a9d87fa15142f8ddea12a55942afc5728000798f95a769cf"
+    },
+    {
+      "Name": "24-interaction.md",
+      "Bytes": 4243,
+      "Sha256": "ffec75acfca24ae8e44ffbb8758bbefbe895f43ad2857aade1b144595f556096"
+    },
+    {
+      "Name": "25-addons.md",
+      "Bytes": 4161,
+      "Sha256": "f8183ab3bc2d27d826a264f06bf5369e701e54b4d8e7833cc74bdca164937e8b"
+    },
+    {
+      "Name": "26-readiness.md",
+      "Bytes": 7640,
+      "Sha256": "ba96024711bc8ceeba639a6835957fd0d06f0c01e9b597e112d05beaa4e7304b"
+    },
+    {
+      "Name": "27-speech.md",
+      "Bytes": 4175,
+      "Sha256": "49aa39888b2ceab3bfa44a4f3775b30b2f7f7f602f6ba6ca6a056a4d20e8aa85"
+    },
+    {
+      "Name": "28-chat.md",
+      "Bytes": 4774,
+      "Sha256": "ba622679808faa919c56175909f8c7b48659e8f0fef51f586934b90c866a21a5"
+    },
+    {
+      "Name": "Application.dll",
+      "Bytes": 172544,
+      "Sha256": "0a518e5a12cc149a1b34712712ea97d2af14b38b6718c9755b20e460ac6392e2"
+    },
+    {
+      "Name": "author/appearance.example.json",
+      "Bytes": 961,
+      "Sha256": "bf362bda1ad04c2790cb5e3b381c8780b7158afca7f707475a4f5d5bda1ac1f8"
+    },
+    {
+      "Name": "author/flashcards.example.json",
+      "Bytes": 562,
+      "Sha256": "dd3301dc459ad50e2b26e2c9ce9648ffd4095387922cca97a4484bf44ad81f4b"
+    },
+    {
+      "Name": "author/pack_addon.py",
+      "Bytes": 2139,
+      "Sha256": "f25ca653b925082f4ed6d2fbd3c9293f33fd5f2e7846b566c8ced29b941c23bf"
+    },
+    {
+      "Name": "author/pack_frames.py",
+      "Bytes": 5023,
+      "Sha256": "47f8cf26d79d0a8a286e77f4f798f031ef018b2c7d86fba38f69e77dae1bcbcb"
+    },
+    {
+      "Name": "Contracts.dll",
+      "Bytes": 167424,
+      "Sha256": "44996d4b8c11971b86b990c6e994ca4f94fbf070a3b8dd85b1c71b5acf7faaf0"
+    },
+    {
+      "Name": "Domain.dll",
+      "Bytes": 81408,
+      "Sha256": "645204ddf82cfd0f59d55bcc39c771447c5adc38881abacd0486b9eb271cbd41"
+    },
+    {
+      "Name": "extensions/focus.json",
+      "Bytes": 339,
+      "Sha256": "e1556c93266730738fb4b5f2226af0fa8fe0932489b808e21f8ff3cba46e7964"
+    },
+    {
+      "Name": "extensions/radio.json",
+      "Bytes": 532,
+      "Sha256": "301b43ad2c596615dec70fc8afd9039c5a3fa33d2aa0ade336a9ee8c7faa46a4"
+    },
+    {
+      "Name": "extensions/study.json",
+      "Bytes": 1010,
+      "Sha256": "74dfd9e41a959b0b074e5e79fb5a62e74c4ac649050aba28391743e22ef47c97"
+    },
+    {
+      "Name": "Infrastructure.dll",
+      "Bytes": 242688,
+      "Sha256": "8bfffddb2de7bdf1616a90226ec593f159c1153e3c4381fd14da96bae96605c8"
+    },
+    {
+      "Name": "Microsoft.Data.Sqlite.dll",
+      "Bytes": 177464,
+      "Sha256": "4ffa9156ebb9332bc53196cde2e62997447ad046629216be555e07d5d65f6c19"
+    },
+    {
+      "Name": "notices/Apache-2.0.md",
+      "Bytes": 11324,
+      "Sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    {
+      "Name": "notices/Microsoft-MIT.md",
+      "Bytes": 1073,
+      "Sha256": "8234aaf53ff38c2b1bd0a0a71b7f4230c6898bf4ee33365d67b77fc7283e3dca"
+    },
+    {
+      "Name": "notices/README.md",
+      "Bytes": 1496,
+      "Sha256": "648f7d59a562395cd417bd8ca515af1eec5fefaa28d84df58a1adb88e640c74c"
+    },
+    {
+      "Name": "notices/Speech-NOTICES.md",
+      "Bytes": 76622,
+      "Sha256": "c6926930d0181fa515076603e1305461b1bce5275a8b35337d75d2eef3acad4a"
+    },
+    {
+      "Name": "PetNest.deps.json",
+      "Bytes": 6178,
+      "Sha256": "b32cff4033cadabff16f6950196e3690b76330fd54ae4691a70c8283a57f20b3"
+    },
+    {
+      "Name": "PetNest.dll",
+      "Bytes": 418304,
+      "Sha256": "27ae11d13add89974bb0bd2bd74a2fded96e553fed743766f1642410d1bf4616"
+    },
+    {
+      "Name": "PetNest.exe",
+      "Bytes": 162304,
+      "Sha256": "1d93343482265c0683ea2938de4735d12e603a5e9a5e05bca38654711992b857"
+    },
+    {
+      "Name": "PetNest.runtimeconfig.json",
+      "Bytes": 519,
+      "Sha256": "96bc2946dff8790400d652ec7f8de7bb043e954980d59470c112788b68a1fbd3"
+    },
+    {
+      "Name": "Providers.dll",
+      "Bytes": 31744,
+      "Sha256": "4eec865f298ed36ce7cbe2fdf7e3c3b6f8863210a90db0a7682d469bc99bbe7b"
+    },
+    {
+      "Name": "runtimes/win/lib/net10.0/System.Speech.dll",
+      "Bytes": 686928,
+      "Sha256": "9283e64fb574851f7b3517d364ccafab629ba2e4723abb7fc6441a3edb131539"
+    },
+    {
+      "Name": "SQLitePCLRaw.core.dll",
+      "Bytes": 51200,
+      "Sha256": "3d2ed8e186f124f988ebdb45d0354185b424357be2433bba0033ab9ec31bd25b"
+    },
+    {
+      "Name": "SQLitePCLRaw.provider.winsqlite3.dll",
+      "Bytes": 40448,
+      "Sha256": "9eb05d6065cffb66a5a5489316dfd9e2f595098069fb33d04a02b50052dc2209"
+    },
+    {
+      "Name": "System.Speech.dll",
+      "Bytes": 309544,
+      "Sha256": "a1439a9b95e86ca88a72457d6e4ef1451aaa79652b101841c08e8ede77a16225"
+    },
+    {
+      "Name": "workers/feiyu/voice.py",
+      "Bytes": 4763,
+      "Sha256": "0033f8347df7b413b9df08d737686904ed7ccaaf6f636582f6dc3b79a456d65c"
+    },
+    {
+      "Name": "使用说明.md",
+      "Bytes": 18934,
+      "Sha256": "7e2ed498609223926173fd1d28713113fc1d746a6d6f7513831e2bc6d957dc6c"
+    },
+    {
+      "Name": "小镇玩法.md",
+      "Bytes": 13559,
+      "Sha256": "cac367ab4086aedaeb1748c7e88744dca5835fa8940a09b181698b0def1a6ad6"
+    },
+    {
+      "Name": "陪伴版指南.md",
+      "Bytes": 6427,
+      "Sha256": "8fb49f3736fc3c7f76014b60c5a3fb4fd047d12122e46b1ebc7b8026f117b9f9"
+    },
+    {
+      "Name": "首日玩法.md",
+      "Bytes": 3706,
+      "Sha256": "042097691e9f40e2327e65f791295e2eab262405b15f78d49488797088ba191a"
+    },
+    {
+      "Name": "PetNest.Harbor.dll",
+      "Sha256": "61834e353d8ec20a0b8cb35719d78741af294fc6a1ecf612e820c13570ff42bf",
+      "Bytes": 1262592
+    },
+    {
+      "Name": "PetNest.Tides.dll",
+      "Sha256": "646220d87d54a523448aae5dc2abdf390373b75ecb3aacfdb86d248a8ea5cb63",
+      "Bytes": 113152
+    }
+  ]
+}

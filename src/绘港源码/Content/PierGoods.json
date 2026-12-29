@@ -1,0 +1,1115 @@
+{
+  "goods": [
+    {
+      "id": "cracker",
+      "name": "苏打饼",
+      "kind": "food",
+      "price": 3,
+      "effect": "饱腹 +6，心情 +1",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 6,
+        "consume": true
+      }
+    },
+    {
+      "id": "eggroll",
+      "name": "香草蛋卷",
+      "kind": "food",
+      "price": 6,
+      "effect": "饱腹 +11，精力 +3",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 11,
+        "consume": true
+      }
+    },
+    {
+      "id": "corn",
+      "name": "烤玉米",
+      "kind": "food",
+      "price": 7,
+      "effect": "饱腹 +17，心情 +2",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 17,
+        "consume": true
+      }
+    },
+    {
+      "id": "soymilk",
+      "name": "热豆浆",
+      "kind": "food",
+      "price": 6,
+      "effect": "精力 +6，饱腹 +3",
+      "use": {
+        "id": "restore",
+        "stat": "energy",
+        "delta": 6,
+        "consume": true
+      }
+    },
+    {
+      "id": "lime",
+      "name": "鲜果汽水",
+      "kind": "food",
+      "price": 8,
+      "effect": "精力 +5，心情 +5",
+      "use": {
+        "id": "restore",
+        "stat": "energy",
+        "delta": 5,
+        "consume": true
+      }
+    },
+    {
+      "id": "peach",
+      "name": "莓果奶冻",
+      "kind": "food",
+      "price": 10,
+      "effect": "心情 +6，饱腹 +4",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 6,
+        "consume": true
+      }
+    },
+    {
+      "id": "sandwich",
+      "name": "鸡蛋三明治",
+      "kind": "food",
+      "price": 11,
+      "effect": "饱腹 +21，精力 +6",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 21,
+        "consume": true
+      }
+    },
+    {
+      "id": "porridge",
+      "name": "南瓜粥",
+      "kind": "food",
+      "price": 10,
+      "effect": "饱腹 +18，心情 +6",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 18,
+        "consume": true
+      }
+    },
+    {
+      "id": "plum",
+      "name": "果干凉茶",
+      "kind": "food",
+      "price": 13,
+      "effect": "精力 +12，心情 +3",
+      "use": {
+        "id": "restore",
+        "stat": "energy",
+        "delta": 12,
+        "consume": true
+      }
+    },
+    {
+      "id": "miso",
+      "name": "豆香汤饭",
+      "kind": "food",
+      "price": 13,
+      "effect": "饱腹 +28，精力 +3",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 28,
+        "consume": true
+      }
+    },
+    {
+      "id": "cocoa",
+      "name": "坚果可可",
+      "kind": "food",
+      "price": 16,
+      "effect": "精力 +11，心情 +9",
+      "use": {
+        "id": "restore",
+        "stat": "energy",
+        "delta": 11,
+        "consume": true
+      }
+    },
+    {
+      "id": "noodle",
+      "name": "香草蛋拌面",
+      "kind": "food",
+      "price": 16,
+      "effect": "饱腹 +30，心情 +8",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 30,
+        "consume": true
+      }
+    },
+    {
+      "id": "chowder",
+      "name": "玉米浓汤",
+      "kind": "food",
+      "price": 19,
+      "effect": "饱腹 +24，精力 +12",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 24,
+        "consume": true
+      }
+    },
+    {
+      "id": "salmon",
+      "name": "香煎鱼排",
+      "kind": "food",
+      "price": 24,
+      "effect": "饱腹 +39，心情 +10",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 39,
+        "consume": true
+      }
+    },
+    {
+      "id": "pilaf",
+      "name": "坚果焖饭",
+      "kind": "food",
+      "price": 25,
+      "effect": "饱腹 +46，精力 +5",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 46,
+        "consume": true
+      }
+    },
+    {
+      "id": "picnic",
+      "name": "野餐两层篮",
+      "kind": "food",
+      "price": 32,
+      "effect": "饱腹 +55，心情 +13",
+      "use": {
+        "id": "restore",
+        "stat": "satiety",
+        "delta": 55,
+        "consume": true
+      }
+    },
+    {
+      "id": "spin",
+      "name": "木陀螺",
+      "kind": "toy",
+      "price": 9,
+      "effect": "心情 +2 · 间隔 4 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 2,
+        "consume": false
+      }
+    },
+    {
+      "id": "ring",
+      "name": "套圈架",
+      "kind": "toy",
+      "price": 16,
+      "effect": "心情 +4，精力 +1 · 间隔 8 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 4,
+        "consume": false
+      }
+    },
+    {
+      "id": "drum",
+      "name": "手鼓",
+      "kind": "toy",
+      "price": 18,
+      "effect": "心情 +9 · 间隔 22 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 9,
+        "consume": false
+      }
+    },
+    {
+      "id": "maze",
+      "name": "滚珠迷宫",
+      "kind": "toy",
+      "price": 22,
+      "effect": "心情 +6，精力 +1 · 间隔 14 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 6,
+        "consume": false
+      }
+    },
+    {
+      "id": "hoop",
+      "name": "桌上篮筐",
+      "kind": "toy",
+      "price": 27,
+      "effect": "心情 +4 · 间隔 5 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 4,
+        "consume": false
+      }
+    },
+    {
+      "id": "blocks",
+      "name": "积木城",
+      "kind": "toy",
+      "price": 34,
+      "effect": "心情 +13 · 间隔 30 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 13,
+        "consume": false
+      }
+    },
+    {
+      "id": "chess",
+      "name": "旅行跳棋",
+      "kind": "toy",
+      "price": 38,
+      "effect": "心情 +11，精力 +2 · 间隔 27 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 11,
+        "consume": false
+      }
+    },
+    {
+      "id": "whistle",
+      "name": "陶笛",
+      "kind": "toy",
+      "price": 41,
+      "effect": "心情 +6，精力 +3 · 间隔 18 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 6,
+        "consume": false
+      }
+    },
+    {
+      "id": "train",
+      "name": "发条火车",
+      "kind": "toy",
+      "price": 56,
+      "effect": "心情 +17 · 间隔 45 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 17,
+        "consume": false
+      }
+    },
+    {
+      "id": "hammock",
+      "name": "摇摇吊床",
+      "kind": "toy",
+      "price": 64,
+      "effect": "心情 +8，精力 +5 · 间隔 36 分钟",
+      "use": {
+        "id": "restore",
+        "stat": "mood",
+        "delta": 8,
+        "consume": false
+      }
+    },
+    {
+      "id": "boat",
+      "name": "纸船",
+      "kind": "gift",
+      "price": 7,
+      "effect": "寄便笺或送给桌宠 · 心情 +5",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 5,
+        "consume": true
+      }
+    },
+    {
+      "id": "postcard",
+      "name": "压花卡片",
+      "kind": "gift",
+      "price": 10,
+      "effect": "交委托或送给桌宠 · 心情 +7",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 7,
+        "consume": true
+      }
+    },
+    {
+      "id": "bouquet",
+      "name": "香草花束",
+      "kind": "gift",
+      "price": 18,
+      "effect": "交委托或送给桌宠 · 心情 +11，精力 +2",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 11,
+        "consume": true
+      }
+    },
+    {
+      "id": "badge",
+      "name": "航线徽章",
+      "kind": "gift",
+      "price": 22,
+      "effect": "送给桌宠 · 心情 +15",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 15,
+        "consume": true
+      }
+    },
+    {
+      "id": "pinwheel",
+      "name": "小风车",
+      "kind": "gift",
+      "price": 6,
+      "effect": "送给桌宠 · 心情 +3，精力 +2",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 3,
+        "consume": true
+      }
+    },
+    {
+      "id": "stamp",
+      "name": "旧港邮票",
+      "kind": "gift",
+      "price": 9,
+      "effect": "送给桌宠 · 心情 +6，精力 +1",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 6,
+        "consume": true
+      }
+    },
+    {
+      "id": "bookmark",
+      "name": "流苏书签",
+      "kind": "gift",
+      "price": 12,
+      "effect": "送给桌宠 · 心情 +6，精力 +4",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 6,
+        "consume": true
+      }
+    },
+    {
+      "id": "soap",
+      "name": "香皂礼盒",
+      "kind": "gift",
+      "price": 14,
+      "effect": "送给桌宠 · 心情 +4，精力 +7",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 4,
+        "consume": true
+      }
+    },
+    {
+      "id": "pouch",
+      "name": "棉布香囊",
+      "kind": "gift",
+      "price": 16,
+      "effect": "送给桌宠 · 心情 +8，精力 +5",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 8,
+        "consume": true
+      }
+    },
+    {
+      "id": "shellbox",
+      "name": "迷你八音盒",
+      "kind": "gift",
+      "price": 24,
+      "effect": "送给桌宠 · 心情 +14，精力 +4",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 14,
+        "consume": true
+      }
+    },
+    {
+      "id": "knit",
+      "name": "手织围巾",
+      "kind": "gift",
+      "price": 27,
+      "effect": "送给桌宠 · 心情 +10，精力 +10",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 10,
+        "consume": true
+      }
+    },
+    {
+      "id": "snow",
+      "name": "水晶雪景球",
+      "kind": "gift",
+      "price": 34,
+      "effect": "送给桌宠 · 心情 +21，精力 +3",
+      "use": {
+        "id": "gift",
+        "stat": "mood",
+        "delta": 21,
+        "consume": true
+      }
+    },
+    {
+      "id": "starclock",
+      "name": "潮汐挂钟",
+      "kind": "decor",
+      "price": 42,
+      "effect": "墙面装饰",
+      "use": {
+        "id": "place",
+        "slot": "wall"
+      }
+    },
+    {
+      "id": "prints",
+      "name": "蓝晒画",
+      "kind": "decor",
+      "price": 29,
+      "effect": "墙面装饰",
+      "use": {
+        "id": "place",
+        "slot": "wall"
+      }
+    },
+    {
+      "id": "pennants",
+      "name": "彩旗串",
+      "kind": "decor",
+      "price": 17,
+      "effect": "墙面装饰",
+      "use": {
+        "id": "place",
+        "slot": "wall"
+      }
+    },
+    {
+      "id": "skymap",
+      "name": "北天星图",
+      "kind": "decor",
+      "price": 54,
+      "effect": "墙面装饰",
+      "use": {
+        "id": "place",
+        "slot": "wall"
+      }
+    },
+    {
+      "id": "globe",
+      "name": "黄铜地球仪",
+      "kind": "decor",
+      "price": 89,
+      "effect": "地面景观位",
+      "use": {
+        "id": "place",
+        "slot": "floor"
+      }
+    },
+    {
+      "id": "greenbox",
+      "name": "玻璃花房",
+      "kind": "decor",
+      "price": 77,
+      "effect": "地面景观位",
+      "use": {
+        "id": "place",
+        "slot": "floor"
+      }
+    },
+    {
+      "id": "jukebox",
+      "name": "黑胶唱机",
+      "kind": "decor",
+      "price": 96,
+      "effect": "地面景观位",
+      "use": {
+        "id": "place",
+        "slot": "floor"
+      }
+    },
+    {
+      "id": "wheat",
+      "name": "面粉",
+      "kind": "material",
+      "price": 3,
+      "effect": "拌面、饼干、三明治",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "milk",
+      "name": "鲜奶",
+      "kind": "material",
+      "price": 4,
+      "effect": "浓汤、可可、奶冻",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "beans",
+      "name": "黄豆",
+      "kind": "material",
+      "price": 3,
+      "effect": "豆浆、汤饭",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "egg",
+      "name": "鸡蛋",
+      "kind": "material",
+      "price": 4,
+      "effect": "蛋卷、三明治",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "berries",
+      "name": "果干",
+      "kind": "material",
+      "price": 4,
+      "effect": "野餐篮、果茶、奶冻",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "nuts",
+      "name": "坚果",
+      "kind": "material",
+      "price": 5,
+      "effect": "焖饭、热可可",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "ink",
+      "name": "蓝墨水",
+      "kind": "material",
+      "price": 5,
+      "effect": "蓝晒画、星图",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "cloth",
+      "name": "棉布",
+      "kind": "material",
+      "price": 5,
+      "effect": "香囊、彩旗",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "clay",
+      "name": "陶泥",
+      "kind": "material",
+      "price": 5,
+      "effect": "陶笛、香皂托",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "brass",
+      "name": "黄铜片",
+      "kind": "material",
+      "price": 6,
+      "effect": "机芯、刻度圈",
+      "use": {
+        "id": "ingredient"
+      }
+    },
+    {
+      "id": "net",
+      "name": "细网兜",
+      "kind": "gear",
+      "price": 18,
+      "effect": "散步 · 没找到纪念物时再试一次，成功率 30%",
+      "use": {
+        "id": "equip",
+        "tag": "net"
+      }
+    },
+    {
+      "id": "case",
+      "name": "防震盒",
+      "kind": "gear",
+      "price": 31,
+      "effect": "半日游 · 没找到纪念物时再试一次，成功率 36%",
+      "use": {
+        "id": "equip",
+        "tag": "case"
+      }
+    },
+    {
+      "id": "chest",
+      "name": "行李箱",
+      "kind": "gear",
+      "price": 49,
+      "effect": "远行 · 没找到纪念物时再试一次，成功率 43%",
+      "use": {
+        "id": "equip",
+        "tag": "chest"
+      }
+    },
+    {
+      "id": "tongs",
+      "name": "拾贝钳",
+      "kind": "gear",
+      "price": 35,
+      "effect": "栈桥、灯塔小岛、珊瑚档案馆 · 没找到纪念物时再试一次，成功率 55%",
+      "use": {
+        "id": "equip",
+        "tag": "tongs"
+      }
+    },
+    {
+      "id": "tube",
+      "name": "画筒",
+      "kind": "gear",
+      "price": 31,
+      "effect": "画伞小巷、纸舟街、远洋邮局 · 没找到纪念物时再试一次，成功率 52%",
+      "use": {
+        "id": "equip",
+        "tag": "tube"
+      }
+    },
+    {
+      "id": "lupe",
+      "name": "折叠放大镜",
+      "kind": "gear",
+      "price": 38,
+      "effect": "花园、回声山谷、观测台 · 没找到纪念物时再试一次，成功率 56%",
+      "use": {
+        "id": "equip",
+        "tag": "lupe"
+      }
+    }
+  ],
+  "recipes": [
+    {
+      "id": "cracker",
+      "skill": "cook",
+      "level": 1,
+      "inputs": {
+        "wheat": 1
+      },
+      "minutes": 2
+    },
+    {
+      "id": "eggroll",
+      "skill": "cook",
+      "level": 2,
+      "inputs": {
+        "egg": 1,
+        "herb": 1
+      },
+      "minutes": 3
+    },
+    {
+      "id": "soymilk",
+      "skill": "cook",
+      "level": 1,
+      "inputs": {
+        "beans": 1
+      },
+      "minutes": 3
+    },
+    {
+      "id": "lime",
+      "skill": "cook",
+      "level": 2,
+      "inputs": {
+        "fruit": 1
+      },
+      "minutes": 4
+    },
+    {
+      "id": "sandwich",
+      "skill": "cook",
+      "level": 2,
+      "inputs": {
+        "wheat": 1,
+        "egg": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "plum",
+      "skill": "cook",
+      "level": 3,
+      "inputs": {
+        "leaf": 1,
+        "berries": 1
+      },
+      "minutes": 4
+    },
+    {
+      "id": "miso",
+      "skill": "cook",
+      "level": 4,
+      "inputs": {
+        "rice": 1,
+        "beans": 1,
+        "herb": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "cocoa",
+      "skill": "cook",
+      "level": 4,
+      "inputs": {
+        "milk": 1,
+        "nuts": 1
+      },
+      "minutes": 6
+    },
+    {
+      "id": "noodle",
+      "skill": "cook",
+      "level": 5,
+      "inputs": {
+        "wheat": 1,
+        "egg": 1,
+        "herb": 1
+      },
+      "minutes": 6
+    },
+    {
+      "id": "chowder",
+      "skill": "cook",
+      "level": 5,
+      "inputs": {
+        "corn": 1,
+        "milk": 1,
+        "herb": 1
+      },
+      "minutes": 7
+    },
+    {
+      "id": "pilaf",
+      "skill": "cook",
+      "level": 6,
+      "inputs": {
+        "rice": 2,
+        "nuts": 1
+      },
+      "minutes": 9
+    },
+    {
+      "id": "pinwheel",
+      "skill": "craft",
+      "level": 1,
+      "inputs": {
+        "paper": 1,
+        "thread": 1
+      },
+      "minutes": 2
+    },
+    {
+      "id": "bookmark",
+      "skill": "craft",
+      "level": 2,
+      "inputs": {
+        "thread": 2,
+        "paper": 1
+      },
+      "minutes": 4
+    },
+    {
+      "id": "soap",
+      "skill": "craft",
+      "level": 3,
+      "inputs": {
+        "clay": 1,
+        "herb": 1
+      },
+      "minutes": 6
+    },
+    {
+      "id": "pouch",
+      "skill": "garden",
+      "level": 3,
+      "inputs": {
+        "cloth": 1,
+        "herb": 1,
+        "thread": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "shellbox",
+      "skill": "craft",
+      "level": 6,
+      "inputs": {
+        "brass": 2,
+        "wood": 1,
+        "glass": 1
+      },
+      "minutes": 8
+    },
+    {
+      "id": "knit",
+      "skill": "craft",
+      "level": 5,
+      "inputs": {
+        "thread": 4,
+        "cloth": 1
+      },
+      "minutes": 9
+    },
+    {
+      "id": "snow",
+      "skill": "craft",
+      "level": 7,
+      "inputs": {
+        "glass": 2,
+        "wood": 1,
+        "brass": 1,
+        "thread": 1
+      },
+      "minutes": 12
+    },
+    {
+      "id": "spin",
+      "skill": "craft",
+      "level": 2,
+      "inputs": {
+        "wood": 1
+      },
+      "minutes": 3
+    },
+    {
+      "id": "ring",
+      "skill": "craft",
+      "level": 3,
+      "inputs": {
+        "wood": 2,
+        "thread": 1
+      },
+      "minutes": 4
+    },
+    {
+      "id": "whistle",
+      "skill": "music",
+      "level": 4,
+      "inputs": {
+        "clay": 2,
+        "herb": 1
+      },
+      "minutes": 6
+    },
+    {
+      "id": "maze",
+      "skill": "craft",
+      "level": 4,
+      "inputs": {
+        "glass": 1,
+        "wood": 2
+      },
+      "minutes": 7
+    },
+    {
+      "id": "pennants",
+      "skill": "art",
+      "level": 2,
+      "inputs": {
+        "cloth": 2,
+        "thread": 1
+      },
+      "minutes": 4
+    },
+    {
+      "id": "prints",
+      "skill": "art",
+      "level": 4,
+      "inputs": {
+        "ink": 1,
+        "paper": 2
+      },
+      "minutes": 6
+    },
+    {
+      "id": "skymap",
+      "skill": "astro",
+      "level": 5,
+      "inputs": {
+        "ink": 1,
+        "paper": 2,
+        "wood": 1,
+        "brass": 1
+      },
+      "minutes": 8
+    },
+    {
+      "id": "starclock",
+      "skill": "craft",
+      "level": 8,
+      "inputs": {
+        "brass": 2,
+        "wood": 2,
+        "glass": 1
+      },
+      "minutes": 9
+    },
+    {
+      "id": "globe",
+      "skill": "map",
+      "level": 6,
+      "inputs": {
+        "brass": 3,
+        "paper": 2,
+        "wood": 1,
+        "ink": 1
+      },
+      "minutes": 12
+    },
+    {
+      "id": "greenbox",
+      "skill": "garden",
+      "level": 5,
+      "inputs": {
+        "glass": 3,
+        "wood": 2,
+        "herb": 2
+      },
+      "minutes": 12
+    },
+    {
+      "id": "jukebox",
+      "skill": "music",
+      "level": 7,
+      "inputs": {
+        "brass": 3,
+        "wood": 2,
+        "thread": 2
+      },
+      "minutes": 15
+    },
+    {
+      "id": "tube",
+      "skill": "art",
+      "level": 4,
+      "inputs": {
+        "paper": 3,
+        "cloth": 1,
+        "thread": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "net",
+      "skill": "craft",
+      "level": 3,
+      "inputs": {
+        "thread": 3,
+        "wood": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "tongs",
+      "skill": "nature",
+      "level": 5,
+      "inputs": {
+        "brass": 2,
+        "wood": 1
+      },
+      "minutes": 7
+    },
+    {
+      "id": "lupe",
+      "skill": "nature",
+      "level": 6,
+      "inputs": {
+        "glass": 2,
+        "brass": 1
+      },
+      "minutes": 10
+    },
+    {
+      "id": "case",
+      "skill": "photo",
+      "level": 4,
+      "inputs": {
+        "wood": 2,
+        "cloth": 2
+      },
+      "minutes": 8
+    },
+    {
+      "id": "peach",
+      "skill": "cook",
+      "level": 3,
+      "inputs": {
+        "berries": 1,
+        "milk": 1
+      },
+      "minutes": 5
+    },
+    {
+      "id": "picnic",
+      "skill": "cook",
+      "level": 8,
+      "inputs": {
+        "riceball": 2,
+        "berries": 1,
+        "corn": 1
+      },
+      "minutes": 12
+    }
+  ]
+}

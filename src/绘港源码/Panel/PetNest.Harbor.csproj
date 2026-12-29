@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <Product>PetNest Beta 0.4.0</Product>
+    <FileVersion>0.4.0.0</FileVersion>
+    <InformationalVersion>0.4.0-beta.1</InformationalVersion>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <RootNamespace>PetNest.Harbor</RootNamespace>
+    <Description>PetNest 绘港</Description>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <Import Project="../FramePress/Directory.Build.props"/>
+  <ItemGroup>
+    <FrameBinary Include="FramePress.dll;FramePress.exe;FramePress.deps.json;FramePress.runtimeconfig.json"/>
+    <StockRole Include="cape;tide;pear"/>
+    <EmbeddedResource Include="@(FrameSource);../FramePress/Program.cs;../FramePress/FramePress.csproj;../FramePress/Directory.Build.props" LogicalName="FrameKit.%(Filename)%(Extension)"/>
+    <EmbeddedResource Include="@(FrameBinary->'$(PetNestBuildRoot)frame/%(Identity)')" LogicalName="FrameTool.%(Filename)%(Extension)"/>
+    <Compile Include="@(FrameSource)" Link="Frames/%(Filename)%(Extension)"/>
+    <EmbeddedResource Include="@(StockRole->'../Content/Companions/%(Identity).png');@(StockRole->'../Content/Companions/%(Identity).json')" LogicalName="Companions.%(Filename)%(Extension)"/>
+    <EmbeddedResource Include="../Content/PierCourses.json" LogicalName="PierCourses.json"/>
+    <InternalsVisibleTo Include="Harbor.Check"/>
+    <ProjectReference Include="..\Tides\PetNest.Tides.csproj"/>
+    <Reference Include="$(Original)Infrastructure.dll" />
+    <Using Remove="System.Windows.Forms"/>
+    <Using Remove="System.Drawing"/>
+  </ItemGroup>
+</Project>
