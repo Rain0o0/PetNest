@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PetNest 桌宠 · 把你画的角色养在 Windows 桌面上</title>
+<meta name="description" content="让一张立绘拥有 106 个动作。来港湾镇挑个桌宠、玩一局白灯塔。支持 Ollama、DeepSeek、OpenAI 兼容接口、语音聊天与小镇养成。">
+<meta name="theme-color" content="#fffaf0">
+<meta property="og:title" content="PetNest · 你忙你的，我去放风筝。">
+<meta property="og:description" content="在浏览器里换角色、试动作，带一艘小船回白灯塔。喜欢就带回 Windows 桌面。">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rain0o0.github.io/PetNest/">
+<meta property="og:image" content="https://rain0o0.github.io/PetNest/assets/cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="nest.svg"><link rel="stylesheet" href="style.css">
+<script defer src="pet.js"></script><script defer src="sea.js"></script>
+</head>
+<body>
+<header>
+ <a class="brand" href="./"><img src="nest.svg" alt="" width="38" height="38">PetNest</a>
+ <nav><a href="#play">试玩白灯塔</a><a href="#life">桌边生活</a><a href="https://github.com/Rain0o0/PetNest">GitHub ↗</a><a class="nav-dl" href="#download">下载</a></nav>
+</header>
+<main>
+<section class="hero" id="home" aria-label="桌宠试住">
+ <div class="land"></div>
+ <div class="lead">
+  <p class="tag"><span></span> Windows AI 桌宠　/　港湾镇</p>
+  <h1>你忙你的，<br><span id="line">我去放风筝。</span></h1>
+  <p class="byline">把你画的角色养在桌面上。<br>想聊就按中键，忙时让它自己去旅行。</p>
+  <div class="buttons"><a href="#download" class="button">带回桌面 <span>↓</span></a><a class="ghost" href="#play">试玩白灯塔 <span>↘</span></a></div>
+ </div>
+ <div class="stage"><span></span><button type="button" id="actor" aria-label="换一个动作"><img id="pet" src="assets/tide.png" alt="汐禾放风筝" fetchpriority="high"></button></div>
+ <div class="controls">
+   <div class="cast" role="group" aria-label="挑选桌宠">
+   <button aria-pressed="true" data-pet="tide"><span><img src="assets/tide.png" alt=""></span>汐禾</button>
+   <button aria-pressed="false" data-pet="cape"><span><img src="assets/cape.png" alt=""></span>南屿</button>
+   <button aria-pressed="false" data-pet="pear"><span><img src="assets/pear.png" alt=""></span>棠梨</button>
+   </div>
+   <div class="move"><button id="prev" aria-label="上一个动作">‹</button><button id="action" aria-label="下一个动作">放风筝</button><button id="next" aria-label="下一个动作">›</button></div>
+   <button id="quick-share" aria-label="分享当前角色和动作" title="分享当前角色和动作"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5L15 6.5M8 13.5L15 17.5"/></svg></button><button id="pause" aria-label="暂停动画" title="暂停动画">Ⅱ</button>
+ </div>
+ <output id="copy-state"></output><div id="status" role="status" class="sr"></div>
+</section>
+<section id="play" class="game section">
+ <div class="pitch">
+ <p class="kicker">港湾镇游艺室　/　试玩</p>
+ <h2>天黑前，<br>把浮灯带回来。</h2>
+ <p>船在左下角。点相邻的海面，按编号收齐浮灯，再驶进右上角的白灯塔。</p>
+ <p id="rules">每走一格用一格油，礁石得绕开。</p>
+ <div class="modes" aria-label="选择航线" role="group"><button id="easy" aria-pressed="true">近岸练习</button><button id="hard" aria-pressed="false">潮汐挑战</button></div>
+ </div>
+ <div class="chart">
+ <div class="indicators"><strong id="aim"></strong><span id="tide"></span><span id="fuel"></span></div>
+ <div id="board" role="group" aria-label="白灯塔航海图"></div>
+ <div class="tools"><button id="undo">退一步</button><button id="reset">重来</button><button id="wait">等潮</button><button id="tip">提示</button></div>
+ <p role="status" id="feedback"></p>
+ </div>
+</section>
+<section class="life" id="life">
+ <div class="section">
+  <p class="kicker">从一张立绘开始</p>
+  <h2>同一个人，106 种小动作。</h2>
+  <p>拖入一张立绘，先试做「伏案打工」。看看手指落在键盘哪里，调好再做整套。<br>可以用本地模板，也可以接入视觉模型。</p>
+  <div class="strip">
+    <figure><img src="assets/cape-code.png" alt="南屿调试程序" loading="lazy"><figcaption>09:10　上班敲代码</figcaption></figure>
+    <figure><img src="assets/cape-noodles.png" alt="南屿吃长面" loading="lazy"><figcaption>12:30　趁热吃碗面</figcaption></figure>
+    <figure><img src="assets/cape-nap.png" alt="南屿午睡" loading="lazy"><figcaption>13:00　眯一会儿</figcaption></figure>
+  </div>
+  <a class="link" href="https://github.com/Rain0o0/PetNest/blob/main/src/绘港源码/Guides/13-looks.md">看立绘怎么做成动画 ↗</a>
+ </div>
+</section>
+<section class="section town">
+ <div class="pitch">
+ <p class="kicker">电脑上的 PetNest</p>
+ <h2>「今天这班，<br>怎么少赚了几枚？」</h2>
+ <p>在桌宠身上按鼠标中键，问问今天的收支。想聊聊手头的工作，把截图贴进聊天框，让能看图的模型一起看。</p>
+ <p>可以接入 Ollama、DeepSeek 或 OpenAI 兼容服务，打开语音听它回答。只想聊天，就切到纯陪伴。</p>
+ <p>想一起玩时，去码头钓鱼，或到旧琴房录段旋律。你离开小镇后，桌宠还能按安排去上课、打工、旅行。</p>
+ </div>
+ <div class="gallery">
+  <img id="screen" loading="lazy" width="914" height="718" src="assets/fish.png" alt="PetNest 码头钓鱼实机画面">
+  <div id="shots" class="modes" role="group" aria-label="切换实机画面"><button data-shot="fish" aria-pressed="true">码头钓鱼</button><button data-shot="piano" aria-pressed="false">旧琴房</button><button data-shot="tower" aria-pressed="false">白灯塔</button></div>
+ </div>
+</section>
+<section id="download">
+ <div class="section">
+ <p class="kicker">PetNest　/　Windows x64</p>
+ <h2>给桌面留个位置。</h2>
+ <p>两个版本都带汐禾、南屿和棠梨。<br>标准版首次选用角色时在本机制作动画，预渲染版已经备好全部动作。</p>
+ <div class="buttons"><a class="button" data-download="standard" href="https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip">标准版　7.23 MiB ↓</a>
+ <a class="ghost" data-download="full" href="https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64.zip">预渲染版　1.22 GiB ↓</a></div>
+ <p class="install">装好 <a href="https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0">.NET 10 桌面运行时</a>，解压后打开 <code>PetNest.exe</code>。<br>按住 Ctrl 拖动桌宠，双击打开面板。</p>
+ </div>
+</section>
+</main>
+<footer><a class="brand" href="#home"><img src="nest.svg" alt="" width="30" height="30">PetNest</a><a href="https://github.com/Rain0o0/PetNest/releases">版本记录</a><a href="https://github.com/Rain0o0/PetNest/issues">反馈</a><button id="share">分享桌宠</button></footer>
+</body></html>
