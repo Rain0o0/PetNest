@@ -115,5 +115,5 @@
     if(to>=0 && to<map.n**2)move(to);
     board.children[state.pos].focus({preventScroll:true});
   });
-  start(0);
+  start(new URLSearchParams(location.search).get('level')==='tide' ? 1 : 0);
 })();
