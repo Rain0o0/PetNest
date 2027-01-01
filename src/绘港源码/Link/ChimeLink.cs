@@ -44,6 +44,16 @@ internal static partial class Program
 
     static void ChimePanel(ModuleDefinition m,ModuleDefinition panel,TypeDefinition studio)
     {
+        var avatar=m.GetType("PetNest.Desktop.PetWindow");
+        var refresh=Find(avatar,"RefreshPet");
+        var lampSetter=refresh.Body.Instructions.Single(i=>i.Operand is MethodReference {Name:"set_Visibility"});
+        var il=refresh.Body.GetILProcessor();
+        Wide(refresh);
+        lampSetter.OpCode=OpCodes.Ldarg_0;
+        lampSetter.Operand=null;
+        var fallback=Instruction.Create(OpCodes.Ldfld,avatar.Fields.Single(f=>f.Name=="Pebble"));
+        il.InsertAfter(lampSetter,fallback);
+        il.InsertAfter(fallback,Instruction.Create(OpCodes.Call,PanelCall(m,panel,"SyncDeskLamp")));
         foreach(string action in new[]{"ExportTo","CaptureLife"})
         {
             var call=Target(MachineFor(studio,action),"Studio","ReadLife");

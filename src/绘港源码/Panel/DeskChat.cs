@@ -18,6 +18,22 @@ namespace PetNest.Harbor;
 
 public sealed partial class HarborPanel
 {
+    // 房间灯具只跟随默认外形；外部帧接管画面时同步收起。
+    public static void SyncDeskLamp(FrameworkElement lamp, Visibility requested, FrameworkElement fallback)
+    {
+        if (requested != Visibility.Visible)
+        {
+            lamp.Visibility = requested;
+            return;
+        }
+        if (!System.Windows.Data.BindingOperations.IsDataBound(lamp, UIElement.VisibilityProperty))
+            lamp.SetBinding(UIElement.VisibilityProperty, new System.Windows.Data.Binding(nameof(UIElement.Visibility))
+            {
+                Source = fallback,
+                Mode = System.Windows.Data.BindingMode.OneWay
+            });
+    }
+
     sealed class DeskLink
     {
         public Window? Studio;

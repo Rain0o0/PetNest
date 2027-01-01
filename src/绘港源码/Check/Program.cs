@@ -204,6 +204,7 @@ internal static class Program
                 case "folio-races" or "folio-races-dark": screen.MoreRaces(args[0].EndsWith("-dark"));break;
                 
                 case "folio-class": screen.CalculationCheck(); break;
+                case "lamp-check": screen.LampCheck();break;
                 case "beta-depth": screen.BetaDepth();break;
                 case "folio-rounds": screen.CurrentSeedCheck();break;
                 case "folio-frames": screen.FolioFrameCheck();break;
