@@ -47,15 +47,15 @@
   function draw() {
     const done=won(state);
     const path=route(state);
-    el('aim').textContent=done?'已靠岸':state.collected===map.lights.length?'回白灯塔':'去收 '+(state.collected+1)+' 号灯';
+    el('aim').textContent=done?'已靠岸':state.collected===map.lights.length?'回白灯塔':'收取 '+(state.collected+1)+' 号灯';
     el('fuel').textContent='余油 '+(budget-state.spent)+' / '+budget;
     el('tide').textContent=level?(state.low?'退潮':'涨潮'):'';
     el('wait').hidden=!level;
     el('undo').disabled=!past.length;
     el('wait').disabled=done || state.spent===budget;
     el('tip').disabled=done || path.cost>budget;
-    el('feedback').textContent=done?'浮灯全部到港，用油 '+state.spent+' 格。'+(state.spent===optimum?'这是最省油的航线！':'最省油的走法只用 '+optimum+' 格。'):
-      path.cost>budget?'剩下的油不够回港，退一步换条航线。':level?'浅黄色是浅滩，涨潮时可以通过。':'绿边是可以航行的海面。';
+    el('feedback').textContent=done?'浮灯全部到港，用油 '+state.spent+' 格。'+(state.spent===optimum?'已走完最省油的航线。':'最省油的走法只用 '+optimum+' 格。'):
+      path.cost>budget?'余油不足，撤销后换条航线。':level?'浅黄色是浅滩，绿框标出可走的位置。':'绿框标出下一步可到达的位置。';
     [...board.children].forEach((tile,i)=>{
       const light = map.lights.indexOf(i);
       const target = state.pos===i ? 'boat' : i===goal()?'tower':map.rocks.includes(i)?'rock':map.pools.includes(i)?'pool':map.sand.includes(i)?'sand':light>=state.collected?'light':'sea';
@@ -73,7 +73,7 @@
     if (won(state)) return;
     const next=travel(state,to);
     if(!next || next.spent>budget) {
-      el('feedback').textContent=map.rocks.includes(to)?'这里有礁石。':map.sand.includes(to)&&state.low?'浅滩退潮了，等一轮再走。':next?'余油不足，退一步试试。':'每次只能向上、下、左、右走一格。';
+      el('feedback').textContent=map.rocks.includes(to)?'这里有礁石。':map.sand.includes(to)&&state.low?'浅滩退潮了，等一轮再走。':next?'余油不足，请撤销上一步。':'每次只能向上、下、左、右走一格。';
       return;
     }
     past.push(state);
@@ -94,22 +94,23 @@
     }
     el('easy').setAttribute('aria-pressed',!id);
     el('hard').setAttribute('aria-pressed',Boolean(id));
-    el('rules').textContent=id?'每步换潮。浅滩只在涨潮时能进，漩涡耗 3 格油。点船等一轮，和走一步一样耗 1 格油。':'每走一格用一格油，礁石得绕开。';
+    el('rules').textContent=id?'每步换潮。涨潮时能进入浅滩，漩涡耗 3 格油。走一格或原地等潮都耗 1 格油。':'每走一格耗一格油，礁石不能通行。';
     draw();
   }
   el('undo').onclick=()=>{if(past.length){state=past.pop();draw();}};
   el('wait').onclick=()=>move(state.pos);
   el('tip').onclick=()=>{
     const at=route(state).path[0];
+    if(at===undefined)return;
     board.children[at].classList.add('tip');
-    el('feedback').textContent=at===state.pos?'先在原地等一轮。':'试试橙色这一格。';
+    el('feedback').textContent=at===state.pos?'先在原地等一轮。':'橙框标出了下一步。';
   };
   el('easy').onclick=()=>start(0);
   el('hard').onclick=()=>start(1);
   el('reset').onclick=()=>start(level);
-  board.addEventListener('keydown',event=>{
+  el('play').addEventListener('keydown',event=>{
     const directions={ArrowLeft:-1,ArrowRight:1,ArrowUp:-map.n,ArrowDown:map.n};
-    if(!(event.key in directions))return;
+    if(event.altKey || event.ctrlKey || event.metaKey || !Object.hasOwn(directions,event.key))return;
     event.preventDefault();
     const to=state.pos+directions[event.key];
     if(to>=0 && to<map.n**2)move(to);

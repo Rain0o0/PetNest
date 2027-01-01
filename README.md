@@ -1,58 +1,50 @@
-[![PetNest · 你忙你的，我去放风筝。点这里来港湾镇试住](docs/assets/cover.png)](https://rain0o0.github.io/PetNest/)
+[![PetNest · 让角色走出聊天框](docs/assets/cover.png?v=3)](https://rain0o0.github.io/PetNest/)
 
-# PetNest · 把你画的角色养在桌面上
+# PetNest · Windows AI 桌宠
 
-你的代码还没跑通，桌角的南屿已经下班吃面了。
+用自己的立绘制作桌宠，配上常用的语音和对话模型。按下鼠标中键，就能在桌面发消息、贴截图，或直接说话。
 
-PetNest 是一款 Windows AI 桌宠。按鼠标中键就能聊天。关掉聊天框，它照样有课要上、有班要赶，还有一张没用掉的车票。
+**[在线预览角色](https://rain0o0.github.io/PetNest/)**　·　[试玩白灯塔](https://rain0o0.github.io/PetNest/?level=tide#play)　·　[下载 Beta 0.4.0](https://github.com/Rain0o0/PetNest/releases/tag/v0.4.0-beta.1)　·　[从源码构建](BUILD.md)
 
-**[在线试住 · 手机也能玩 ↗](https://rain0o0.github.io/PetNest/)**　·　[下载 Windows 标准版](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip)　·　[所有版本](https://github.com/Rain0o0/PetNest/releases)
+## 一张立绘，106 个动作
 
-## 谁住你桌角？
+导入 PNG 或 JPEG，先试做一段「伏案打工」。拖动进度条检查眨眼和手势，调好位置，再生成整套动画。可以用本地模板，也可以让视觉模型辅助定位。每一帧都在本机合成。
 
-| [汐禾 · 唱片店](https://rain0o0.github.io/PetNest/?pet=tide&act=violin) | [南屿 · 白灯塔](https://rain0o0.github.io/PetNest/?pet=cape&act=code) | [棠梨 · 茶馆](https://rain0o0.github.io/PetNest/?pet=pear&act=noodles) |
-| :---: | :---: | :---: |
-| [![汐禾拉琴](docs/assets/tide-violin.webp)](https://rain0o0.github.io/PetNest/?pet=tide&act=violin) | [![南屿写代码](docs/assets/cape-code.webp)](https://rain0o0.github.io/PetNest/?pet=cape&act=code) | [![棠梨吃面](docs/assets/pear-noodles.webp)](https://rain0o0.github.io/PetNest/?pet=pear&act=noodles) |
+[![南屿的原画与敲键盘动作对照，可在网页拖动进度条](docs/assets/motion.png)](https://rain0o0.github.io/PetNest/?pet=cape&act=code#life)
 
-也可以让自己的角色住进来。在「设置 → 外部资源 → 管理外观 → 制作动画」放入一张立绘，先试做 **伏案打工**。看看它眨眼时眉毛的位置，手指刚好落在哪颗键上。调好再做整套，共 106 个动作。
+[逐帧预览](https://rain0o0.github.io/PetNest/?pet=cape&act=code#life)　·　[制作与导入动画](src/绘港源码/Guides/13-looks.md)　·　[配置声库](src/绘港源码/Guides/27-speech.md)
 
-有了喜欢的声线和说话习惯，和外观一起存成预设。下次换人，点一次就够。
+## 在桌面继续上次的对话
 
-[用立绘做动画](src/绘港源码/Guides/13-looks.md)　·　[导入声库](src/绘港源码/Guides/27-speech.md)
+在角色身上按中键打开聊天。接入能看图的模型后，可以直接粘贴截图提问。打开语音，回复里的动作描写默认跳过，只读台词。
 
-## 「这班怎么少赚了几枚？」
+- **模型**：可用本机 Ollama、DeepSeek 或 OpenAI 兼容接口。形象、声线和聊天配置可以存成一套预设。
+- **记忆**：较早的对话在本机整理成摘要，原文保留。点回复下的「依据」，查看本轮引用的记录。
+- **纯陪伴**：只想聊天，在「今天 → 玩法设置」切换模式，省去进食和排班。
 
-查今天的进度，用本地手记就能回答。想聊聊手头的事，接上 Ollama、DeepSeek 或 OpenAI 兼容服务。剪贴板里的截图可以直接贴进聊天框，交给能看图的模型一起看。
+[连接模型](src/绘港源码/Guides/陪伴版指南.md)　·　[附图与看屏](src/绘港源码/Guides/20-pictures.md)　·　[听写与朗读](src/绘港源码/Guides/21-speaking.md)　·　[管理记忆](src/绘港源码/Guides/28-chat.md)
 
-想知道它还记得什么，点回复下的「依据」。忙着画画腾不出手时，打开听写，让它把回话念出来。
+## 小镇里的时间怎么花
 
-只想养个安静的聊天搭子？在「今天 → 玩法设置」切到纯陪伴，吃饭和打工都可以放下。
+在花房值一班，底薪是 8 贝壳。学一级园艺，同一班多拿 2 贝壳。镇上有 12 门课、54 个岗位。你可以自己排课、接班、规划旅行，也可以交给角色安排。
 
-[连接模型](src/绘港源码/Guides/陪伴版指南.md)　·　[附图与看屏](src/绘港源码/Guides/20-pictures.md)　·　[语音与主动搭话](src/绘港源码/Guides/21-speaking.md)　·　[对话与记忆](src/绘港源码/Guides/28-chat.md)
+码头能钓鱼，旧琴房能录下自己的演奏。喜欢解谜，可以直接在浏览器玩一局[白灯塔](https://rain0o0.github.io/PetNest/?level=tide#play)：22 格油，按顺序收齐 4 盏浮灯，再驶回港口。每走一步，潮水都会变。
 
-## 22 格油，4 盏灯。你能剩几格？
+[小镇玩法](src/绘港源码/小镇玩法.md)　·　[课程与工作](src/绘港源码/Guides/14-routine.md)　·　[自动安排](src/绘港源码/Guides/17-autonomy.md)
 
-[![白灯塔实机画面：按编号收灯，最后回到右上角](docs/assets/tower.png)](https://rain0o0.github.io/PetNest/?level=tide#play)
+## 下载 · Windows x64
 
-有时最省油的一步，是原地等潮。**[直接挑战白灯塔 →](https://rain0o0.github.io/PetNest/?level=tide#play)**
+两个版本功能相同，都包含汐禾、南屿和棠梨。
 
-回到小镇，还可以去面包房分两份订单，到旧琴房凭记忆弹一段旋律，或者在码头跟鱼较劲。六处街景都能换题重玩。
-
-[第一天怎么玩](src/绘港源码/首日玩法.md)　·　[小镇与游艺室](src/绘港源码/小镇玩法.md)　·　[课程与打工](src/绘港源码/Guides/14-routine.md)
-
-## 带回 Windows 桌面
-
-| Windows x64 | 首次选角色 |
+| Beta 0.4.0 | 角色动画 |
 | --- | --- |
-| [标准版 · 7.23 MiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip) | 在本机离线生成所选角色的动画 |
-| [预渲染版 · 1.22 GiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64.zip) | 三人的 16,572 帧动画都已备好 |
+| [标准版 · 7.23 MiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip) | 首次选择角色时，在本机离线生成 |
+| [预渲染版 · 1.22 GiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64.zip) | 已包含三位角色的 16,572 帧动画 |
 
-两个版本功能相同。装好 [.NET 10 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，完整解压 ZIP，运行 `PetNest.exe`。
+安装 [.NET 10 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，解压后双击 `PetNest.exe`。按住 Ctrl 拖动角色，双击打开面板。
 
-**Ctrl + 拖动** 移动桌宠　·　**双击** 打开面板　·　**中键** 聊天
-
-[备份和恢复](src/绘港源码/Guides/16-workspace.md)　·　[从源码构建](BUILD.md)　·　[反馈问题](https://github.com/Rain0o0/PetNest/issues)
+[首次设置](src/绘港源码/首日玩法.md)　·　[备份与恢复](src/绘港源码/Guides/16-workspace.md)　·　[反馈问题](https://github.com/Rain0o0/PetNest/issues)
 
 ---
 
-**PetNest** is a Windows AI desktop pet with voice chat, Ollama support and a seaside town to explore. Turn a single drawing into a companion with 106 actions. [Meet the pets](https://rain0o0.github.io/PetNest/) · [Play Lighthouse](https://rain0o0.github.io/PetNest/?level=tide#play) · [Download](https://github.com/Rain0o0/PetNest/releases)
+**PetNest** is an AI desktop pet for Windows. Turn a single illustration into 106 animations, choose a voice, and connect Ollama, DeepSeek or an OpenAI-compatible model. Middle-click the character to chat or share a screenshot. [Live demo](https://rain0o0.github.io/PetNest/) · [Windows downloads](https://github.com/Rain0o0/PetNest/releases)
