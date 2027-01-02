@@ -128,6 +128,7 @@ internal sealed partial class Rig
     internal Bitmap Frame(Clip clip,int index,bool characterOnly=false)
     {
         Pose t=Pose.At(clip,map,(double)index/clip.Length);
+        if(binding.Actor is {IsCassia:true} muse)return CassiaFrame(new Act(muse,clip,t),characterOnly);
         if(binding.Actor is { } cast)return ActFrame(new Act(cast,clip,t),characterOnly);
         double cos=Cos(t.Tilt),sin=Sin(t.Tilt);
         for(int y=0;y<Grid;y++)

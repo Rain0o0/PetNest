@@ -13,6 +13,8 @@
   <ItemGroup>
     <FrameBinary Include="FramePress.dll;FramePress.exe;FramePress.deps.json;FramePress.runtimeconfig.json"/>
     <StockRole Include="cape;tide;pear"/>
+    <CharacterPart Include="tide-head;tide-hair;tide-arms;tide-dress;tide-still;cape-ink;cape-still;pear-head;pear-hair;pear-arms;pear-dress;pear-still"/>
+    <EmbeddedResource Include="@(CharacterPart->'../Content/Companions/%(Identity).png');@(StockRole->'../Content/Companions/%(Identity).html')" LogicalName="Companions.%(Filename)%(Extension)"/>
     <EmbeddedResource Include="@(FrameSource);../FramePress/Program.cs;../FramePress/FramePress.csproj;../FramePress/Directory.Build.props" LogicalName="FrameKit.%(Filename)%(Extension)"/>
     <EmbeddedResource Include="@(FrameBinary->'$(PetNestBuildRoot)frame/%(Identity)')" LogicalName="FrameTool.%(Filename)%(Extension)"/>
     <Compile Include="@(FrameSource)" Link="Frames/%(Filename)%(Extension)"/>

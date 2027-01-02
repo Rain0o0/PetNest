@@ -45,6 +45,11 @@ internal sealed partial class Cast
     {
         var b=sk.Picture.Bounds;
         if(sk.Plan.Stage=="soft")return null;
+        if(sk.Picture.Layers!=null||sk.Picture.Ink!=null)
+        {
+            if(sk.Plan.Hands is not {Length:2} hands || Abs(hands[0][0]-hands[1][0])<.23)return null;
+            return sk.Picture.Layers is { } layers?new Cast(sk,layers.Value):new Cast(sk,true);
+        }
         if(sk.Eyes.Length!=2)return Guided(sk);
         if(b.Width>b.Height*1.82 && b.Height>=56 && sk.Plan.Hands is not {Length:2})
         {

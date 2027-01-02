@@ -7,14 +7,14 @@ using PetNest.Infrastructure;
 
 namespace PetNest.Harbor;
 
-// 发行包只认清单里的三个原创角色。预设保存稳定代号，不记录安装盘符，也不扫描外部素材。
+// 发行包只认清单里的三位内置角色。预设保存稳定代号，不记录安装盘符，也不扫描外部素材。
 internal sealed class StockRole(string id,string name,string trade)
 {
     internal static readonly StockRole[] All=
     [
-        new("tide","汐禾","唱片店店员"),
-        new("cape","南屿","灯塔检修员"),
-        new("pear","棠梨","茶馆掌柜")
+        new("tide","鲸鱼娘","深海领航员"),
+        new("cape","Claude","藏书管理员"),
+        new("pear","Gemini","星图绘制员")
     ];
     internal const string Folder="内置角色";
     internal readonly string Id=id,Name=name,Trade=trade;
@@ -46,11 +46,14 @@ internal sealed class StockRole(string id,string name,string trade)
         var png=Asset(key,".png");
         var json=Asset(key,".json");
         using var digest=IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
-        digest.AppendData("PetNest-Cast-v1"u8);
+        digest.AppendData("PetNest-Cast-v2-ocean"u8);
         digest.AppendData(png);
         digest.AppendData(json);
-        return new(Convert.ToHexString(digest.GetHashAndReset()),Direction.Ensure(Encoding.UTF8.GetString(json),"all"),Portrait.Decode(png));
+        digest.AppendData(Asset(key,".html"));
+        return new(Convert.ToHexString(digest.GetHashAndReset()),Direction.Ensure(Encoding.UTF8.GetString(json),"all"),Portrait.Stock(png,key,part=>Asset(key+"-"+part,".png")));
     }
+
+    internal byte[] Still()=>Asset(Id+"-still",".png");
 
     bool Complete(string root)
     {
@@ -162,6 +165,7 @@ internal sealed class StockRole(string id,string name,string trade)
                result.Results.Length!=Repertoire.All.Length)
                 throw new InvalidDataException(Name+"的手势或表情校验未通过。");
             File.WriteAllBytes(Path.Combine(temp,"原画.png"),Asset(Id,".png"));
+            File.WriteAllBytes(Path.Combine(temp,"预览.html"),Asset(Id,".html"));
             Directory.CreateDirectory(Path.Combine(temp,"pet"));
             File.WriteAllText(Path.Combine(temp,"pet",Id+".lps"),"petname#"+Name);
             File.WriteAllText(Path.Combine(temp,"file",Receipt),Stamp);

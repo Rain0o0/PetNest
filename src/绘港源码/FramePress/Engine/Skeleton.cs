@@ -8,6 +8,7 @@ internal sealed class Skeleton
     internal readonly Portrait Picture;
     internal readonly Map Plan;
     internal readonly Cast? Actor;
+    internal bool Blinks=>Plan.Eyes is not {Length:0 or 1} && (Masks.Length==2 || Actor?.IsCassia==true);
     internal readonly EyeTrace.Eye[] Eyes;
     internal readonly EyeTrace.Spot[][] Masks;
     internal readonly double Cx,Cy,Width,Height,Softness;

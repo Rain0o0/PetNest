@@ -127,7 +127,7 @@ internal sealed partial class Act
                 break;
         }
         if(manner!=null)Manner(manner);
-        if(Doll.Bind.Masks.Length==0)Close=0;
+        if(!Doll.IsCassia && Doll.Bind.Masks.Length==0)Close=0;
         else Close=Doll.Paddles||Doll.Swim?Ease(.3,.88,Close):Clamp01(Close);
         if(Doll.Swim)Swimmer();
         double gain=Clamp(.84+.16*m.Swing,.89,1.07);

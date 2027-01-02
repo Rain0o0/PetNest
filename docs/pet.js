@@ -1,9 +1,14 @@
 (() => {
   const id = key => document.getElementById(key);
   const cast = [...document.querySelectorAll('[data-pet]')];
+  const signature = {tide:'掌心小鲸', cape:'打字机', pear:'接星星'};
+  const media = (role, action, ext) => 'assets/' + role + '-' + action + '.' + ext + '?v=4';
   const actions = [
-    ['violin', '小提琴'],
+    ['special'],
+    ['hello', '打招呼'],
+    ['read', '翻书'],
     ['code', '写代码'],
+    ['violin', '小提琴'],
     ['kite', '放风筝'],
     ['noodles', '吃面'],
     ['nap', '午睡']
@@ -25,14 +30,14 @@
 
   function show() {
     const key = ++serial;
-    const [act, label] = actions[index];
     const who = current.dataset.pet;
+    const [act, label = signature[who]] = actions[index];
     cast.forEach(el => el.setAttribute('aria-pressed', el === current));
-    id('segment').style.transform = 'rotate(' + (index * 72 - 119) + 'deg)';
+    id('segment').style.transform = 'rotate(' + (index * 360 / actions.length - 108) + 'deg)';
     id('position').textContent = String(index + 1).padStart(2, '0');
     id('action').textContent = label;
     sprite.alt = current.textContent.trim() + ' · ' + label;
-    sprite.src = 'assets/' + who + (act === 'kite' ? '' : '-' + act) + '.png';
+    sprite.src = media(who, act, 'png');
     id('status').textContent = sprite.alt;
     transport(id('pause'), !paused, '动画');
     if (paused) return;
@@ -44,7 +49,7 @@
       transport(id('pause'), false, '动画');
       id('status').textContent = '动画加载失败，可重新播放。';
     };
-    motion.src = 'assets/' + who + '-' + act + '.webp';
+    motion.src = media(who, act, 'webp');
   }
 
   function step(offset) {
@@ -52,7 +57,13 @@
     show();
   }
 
-  cast.forEach(el => el.onclick = () => { current = el; show(); });
+  cast.forEach(el => el.onclick = () => {
+    if (current !== el) {
+      current = el;
+      selectDemo();
+    }
+    show();
+  });
   id('pause').onclick = () => { paused = !paused; show(); };
   for (const key of ['actor', 'action', 'next', 'prev']) {
     id(key).onclick = () => step(key === 'prev' ? -1 : 1);
@@ -115,9 +126,9 @@
   const canvas = id('sample');
   const work = id('work');
   const time = id('time');
-  const sampleURL = 'assets/cape-code.webp';
-  let decoder, timer, cursor = 0, reading = false, simple = false;
-  let playing = false, initialized = false, pending = -1;
+  const interval = 58;
+  let demo, near = false;
+  let timer, playing = false;
 
   function stop() {
     playing = false;
@@ -125,33 +136,37 @@
     transport(play, false, '工作动画');
   }
 
-  function previewOnly() {
+  function previewOnly(track) {
+    if (track !== demo) return;
     stop();
-    simple = true;
-    decoder?.close();
-    decoder = null;
+    track.simple = true;
+    track.decoder?.close();
+    track.decoder = null;
     canvas.hidden = true;
     work.hidden = false;
     scrub.hidden = true;
     time.textContent = '播放动作';
-    id('demo-intro').textContent = '先试做一段「伏案打工」，对照原画检查眨眼和落指的位置。';
+    id('demo-intro').textContent = '点播放，对照原画查看工作时的动作。';
   }
 
   // 用页面已有的动画样片逐帧预览；拖动时只解码最后选中的帧。
   async function frame(n) {
-    if (!decoder || simple) return;
-    cursor = pending = n;
+    const track = demo;
+    if (!track.decoder || track.simple) return;
+    track.cursor = track.pending = n;
     scrub.value = n;
-    time.textContent = (n / 10).toFixed(1) + ' s';
-    scrub.setAttribute('aria-valuetext', (n / 10).toFixed(1) + ' 秒');
-    if (reading) return;
-    reading = true;
+    const timestamp = (n * interval / 1000).toFixed(2);
+    time.textContent = timestamp + ' s';
+    scrub.setAttribute('aria-valuetext', timestamp + ' 秒');
+    if (track.reading) return;
+    track.reading = true;
     try {
-      while (pending >= 0) {
-        const at = pending;
-        pending = -1;
-        const result = await decoder.decode({frameIndex:at});
+      while (track === demo && track.pending >= 0) {
+        const at = track.pending;
+        track.pending = -1;
+        const result = await track.decoder.decode({frameIndex:at});
         try {
+          if (track !== demo) return;
           const ctx = canvas.getContext('2d');
           ctx.clearRect(0, 0, canvas.width, canvas.height);
           ctx.drawImage(result.image, 0, 0, canvas.width, canvas.height);
@@ -159,51 +174,81 @@
           canvas.hidden = false;
         } finally { result.image.close(); }
       }
-    } catch { previewOnly(); }
-    finally { reading = false; }
+    } catch { previewOnly(track); }
+    finally { track.reading = false; }
   }
 
-  async function initDemo() {
-    if (initialized) return;
-    initialized = true;
-    if (!window.ImageDecoder || location.protocol === 'file:') return previewOnly();
+  async function initDemo(track) {
+    if (!window.ImageDecoder || location.protocol === 'file:') return previewOnly(track);
     try {
-      const response = await fetch(sampleURL);
+      const response = await fetch(track.clip, {signal:track.abort.signal});
       if (!response.ok) throw Error();
-      decoder = new ImageDecoder({data:await response.arrayBuffer(), type:'image/webp'});
-      await decoder.tracks.ready;
-      const count = decoder.tracks.selectedTrack.frameCount;
+      const data = await response.arrayBuffer();
+      if (track !== demo) return;
+      track.decoder = new ImageDecoder({data, type:'image/webp'});
+      await track.decoder.tracks.ready;
+      if (track !== demo) return;
+      const count = track.decoder.tracks.selectedTrack.frameCount;
       if (count < 2) throw Error();
       scrub.max = count - 1;
       scrub.disabled = false;
       await frame(Math.floor(count * 0.3));
-    } catch { previewOnly(); }
+    } catch { previewOnly(track); }
   }
 
   function playback() {
-    if (simple) {
+    if (demo.simple) {
       playing = !playing;
-      work.src = playing ? sampleURL : 'assets/cape-code.png';
+      work.src = playing ? demo.clip : demo.poster;
       time.textContent = playing ? '暂停动作' : '播放动作';
     } else if (playing) stop();
     else {
       playing = true;
-      timer = setInterval(() => frame(cursor >= +scrub.max ? 0 : cursor + 1), 100);
+      timer = setInterval(() => frame(demo.cursor >= +scrub.max ? 0 : demo.cursor + 1), interval);
     }
     transport(play, playing, '工作动画');
   }
 
-  let ready;
-  const load = () => ready ??= initDemo();
-  play.onclick = async () => { await load(); playback(); };
+  const load = () => demo.ready ??= initDemo(demo);
+
+  function selectDemo() {
+    stop();
+    demo?.abort.abort();
+    demo?.decoder?.close();
+    const who = current.dataset.pet;
+    const name = current.textContent.trim();
+    demo = {clip:media(who, 'code', 'webp'), poster:media(who, 'code', 'png'),
+      cursor:0, pending:-1, abort:new AbortController()};
+    id('art-caption').textContent = name + ' · 原画';
+    id('original').src = media(who, 'art', 'png');
+    id('original').alt = name + '的原始立绘';
+    work.src = demo.poster;
+    work.alt = name + '在电脑前工作';
+    canvas.setAttribute('aria-label', name + '的工作动画');
+    canvas.hidden = true;
+    work.hidden = false;
+    scrub.hidden = false;
+    scrub.disabled = true;
+    scrub.value = 0;
+    time.textContent = '0.00 s';
+    if (near) load();
+  }
+
+  selectDemo();
+  play.onclick = async () => {
+    const track = demo;
+    await load();
+    if (track === demo) playback();
+  };
   scrub.oninput = () => { stop(); frame(+scrub.value); };
   if ('IntersectionObserver' in window) {
     const observer = new IntersectionObserver(entries => {
-      if (entries[0].isIntersecting) load();
+      near = entries[0].isIntersecting;
+      if (near) load();
       else if (playing) playback();
     }, {rootMargin:'120px'});
     observer.observe(id('demo'));
-  } else load();
+  } else { near = true; load(); }
   document.addEventListener('visibilitychange', () => {
     if (document.hidden && playing) playback();
   });

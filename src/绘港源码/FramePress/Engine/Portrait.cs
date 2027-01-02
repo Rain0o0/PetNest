@@ -8,7 +8,7 @@ using System.Buffers.Binary;
 
 namespace PetNest.Frames;
 
-internal sealed class Portrait
+internal sealed partial class Portrait
 {
     internal const int Side=384;
     internal readonly byte[] Reference;

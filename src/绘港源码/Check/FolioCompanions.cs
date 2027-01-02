@@ -78,12 +78,18 @@ internal sealed partial class Screen
             var box=Button("look.stock."+role.Id);
             Require(VisibleIn(box,shell) && HitAt(box,shell),"clipped or obscured "+role.Id);
             var skeleton=new Skeleton(role.Art,role.Directions);
-            Require(skeleton.Actor is {Speak:true,Swim:false,Paddles:false} && skeleton.Masks.Length==2,"face, hands or speech "+role.Id);
+            Require(skeleton.Actor is {Speak:true,Swim:false,Paddles:false} && skeleton.Blinks && skeleton.Actor.IsCassia,"face, hands or speech "+role.Id);
             var manual=new Skeleton(role.Art,role.Directions with {Eyes=[]});
-            Require(manual.Actor!=null && manual.Masks.Length==0,"hands depend on blink");
+            Require(manual.Actor!=null && manual.Masks.Length==0 && !manual.Blinks,"hands depend on blink");
             Require(new Skeleton(role.Art,role.Directions with {Stage="soft"}).Actor==null,"soft mode lost");
             Require(new Skeleton(role.Art,role.Directions with {Hands=role.Directions.Eyes}).Actor==null,"face accepted as hand");
             Require(new Skeleton(role.Art,skeleton.Plan).Plan.Save()==skeleton.Plan.Save(),"landmark drift "+role.Id);
+            var nap=Repertoire.One("a017");
+            var eyelid=new Act(skeleton.Actor!,nap,Pose.At(nap,skeleton.Plan,.5));
+            eyelid.BindBook();
+            var disabled=new Act(manual.Actor!,nap,Pose.At(nap,manual.Plan,.5));
+            disabled.BindBook();
+            Require(eyelid.Close>.78 && disabled.Close==0,"eyelid track "+role.Id);
             Require(!string.IsNullOrEmpty(role.Resolve()),"run bake-companions in the test folder first");
             if(SystemParameters.ClientAreaAnimation)
             {
@@ -146,7 +152,7 @@ internal sealed partial class Screen
         Hit("resources.back");Hit("resources.presets");
         Hit("preset.new");
         Box("preset.title").Text="茶馆";
-        Box("preset.nick").Text="棠梨";
+        Box("preset.nick").Text="Gemini";
         Hit("preset.save");
         var pear=StockRole.All[2];
         Require(File.ReadAllText(Path.Combine(folder,"companion-presets.json")).Contains(pear.Link),"preset stored absolute folder");

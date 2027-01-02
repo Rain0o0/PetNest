@@ -18,7 +18,7 @@ public sealed partial class HarborPanel
         using var image=painter.Frame(clip,index);
         var data=PetNest.Frames.Portrait.Read(image);
         var frame=BitmapSource.Create(image.Width,image.Height,96,96,PixelFormats.Pbgra32,null,data,image.Width*4);
-        var sprite=new CroppedBitmap(frame,new Int32Rect(40,40,304,304));
+        var sprite=new CroppedBitmap(frame,new Int32Rect(16,8,352,352));
         sprite.Freeze();
         return sprite;
     }
@@ -28,8 +28,10 @@ public sealed partial class HarborPanel
     {
         if(!portraits.TryGetValue(role,out var still))
         {
-            var painter=new Rig(new Skeleton(role.Art,role.Directions));
-            still=RolePicture(painter,Repertoire.One("a057"),0);
+            using var source=new System.IO.MemoryStream(role.Still(),false);
+            var frame=BitmapFrame.Create(source,BitmapCreateOptions.PreservePixelFormat,BitmapCacheOption.OnLoad);
+            still=new CroppedBitmap(frame,new Int32Rect(16,8,352,352));
+            still.Freeze();
             portraits.Add(role,still);
         }
         thumbnail.Source=still;
@@ -50,7 +52,8 @@ public sealed partial class HarborPanel
             {
                 await Task.Delay(130,ct);
                 var clip=Repertoire.One("a077");
-                var rig=new Rig(new Skeleton(role.Art,role.Directions));
+                var rig=await Task.Run(()=>new Rig(new Skeleton(role.Art,role.Directions)),ct);
+                ct.ThrowIfCancellationRequested();
                 int delay=FramePress.Timing(clip,role.Directions)*2;
                 for(int i=0;i<clip.Length;i+=2)
                 {

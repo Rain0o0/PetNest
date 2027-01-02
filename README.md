@@ -1,4 +1,4 @@
-[![PetNest · 让角色走出聊天框](docs/assets/cover.png?v=3)](https://rain0o0.github.io/PetNest/)
+[![PetNest · 让角色走出聊天框](docs/assets/cover.png?v=4)](https://rain0o0.github.io/PetNest/)
 
 # PetNest · Windows AI 桌宠
 
@@ -6,11 +6,13 @@
 
 **[在线预览角色](https://rain0o0.github.io/PetNest/)**　·　[试玩白灯塔](https://rain0o0.github.io/PetNest/?level=tide#play)　·　[下载 Beta 0.4.0](https://github.com/Rain0o0/PetNest/releases/tag/v0.4.0-beta.1)　·　[从源码构建](BUILD.md)
 
+[三人合演](docs/petnest.gif?v=4)　·　[鲸鱼娘 · 掌心小鲸](https://rain0o0.github.io/PetNest/?pet=tide&act=special)　·　[Claude · 打字机](https://rain0o0.github.io/PetNest/?pet=cape&act=special)　·　[Gemini · 接星星](https://rain0o0.github.io/PetNest/?pet=pear&act=special)
+
 ## 一张立绘，106 个动作
 
 导入 PNG 或 JPEG，先试做一段「伏案打工」。拖动进度条检查眨眼和手势，调好位置，再生成整套动画。可以用本地模板，也可以让视觉模型辅助定位。每一帧都在本机合成。
 
-[![南屿的原画与敲键盘动作对照，可在网页拖动进度条](docs/assets/motion.png)](https://rain0o0.github.io/PetNest/?pet=cape&act=code#life)
+[![Claude 的原画与调试程序动作，点击可逐帧查看](docs/assets/motion.png?v=4)](https://rain0o0.github.io/PetNest/?pet=cape&act=code#life)
 
 [逐帧预览](https://rain0o0.github.io/PetNest/?pet=cape&act=code#life)　·　[制作与导入动画](src/绘港源码/Guides/13-looks.md)　·　[配置声库](src/绘港源码/Guides/27-speech.md)
 
@@ -34,16 +36,16 @@
 
 ## 下载 · Windows x64
 
-两个版本功能相同，都包含汐禾、南屿和棠梨。
+两个版本功能相同，都包含鲸鱼娘、Claude 和 Gemini。每位角色有 106 个动作。
 
 | Beta 0.4.0 | 角色动画 |
 | --- | --- |
-| [标准版 · 7.23 MiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip) | 首次选择角色时，在本机离线生成 |
-| [预渲染版 · 1.22 GiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64.zip) | 已包含三位角色的 16,572 帧动画 |
+| [标准版 · 23.49 MiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64-compact.zip) | 首次选择角色时，在本机离线生成 |
+| [预渲染版 · 1.76 GiB](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/PetNest-Beta0.4.0-win-x64.zip) | 已包含三位角色的 16,572 帧动画 |
 
-安装 [.NET 10 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，解压后双击 `PetNest.exe`。按住 Ctrl 拖动角色，双击打开面板。
+安装 [.NET 10 桌面运行时](https://dotnet.microsoft.com/zh-cn/download/dotnet/10.0)，解压后双击 `PetNest.exe`。按住 Ctrl 拖动角色，双击打开面板。在「设置 → 外部资源 → 形象与动画 → 管理外观」切换角色。
 
-[首次设置](src/绘港源码/首日玩法.md)　·　[备份与恢复](src/绘港源码/Guides/16-workspace.md)　·　[反馈问题](https://github.com/Rain0o0/PetNest/issues)
+[SHA-256 校验值](https://github.com/Rain0o0/PetNest/releases/download/v0.4.0-beta.1/SHA256SUMS.txt)　·　[首次设置](src/绘港源码/首日玩法.md)　·　[备份与恢复](src/绘港源码/Guides/16-workspace.md)　·　[反馈问题](https://github.com/Rain0o0/PetNest/issues)
 
 ---
 

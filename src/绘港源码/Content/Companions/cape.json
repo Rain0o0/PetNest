@@ -1,113 +1,23 @@
 {
-  "version": 1,
-  "head": [
-    0.499,
-    0.2455,
-    0.498,
-    0.2445
-  ],
-  "eyes": [
-    [
-      0.325,
-      0.37,
-      0.09,
-      0.045
-    ],
-    [
-      0.645,
-      0.37,
-      0.09,
-      0.045
-    ]
-  ],
-  "feet": [
-    [
-      0.325,
-      0.935,
-      0.09,
-      0.06
-    ],
-    [
-      0.645,
-      0.935,
-      0.09,
-      0.06
-    ]
-  ],
-  "hands": [
-    [
-      0.207,
-      0.75,
-      0.043,
-      0.028
-    ],
-    [
-      0.759,
-      0.75,
-      0.043,
-      0.028
-    ]
-  ],
-  "stage": "hands",
-  "manner": "salute",
-  "nature": "step",
-  "accent": "#CA8421",
-  "motions": {
-    "rest": {
-      "swing": 1.08,
-      "lift": 1.04,
-      "hands": 1,
-      "speed": 1,
-      "delay": 0.017
-    },
-    "work": {
-      "swing": 1.08,
-      "lift": 0.98,
-      "hands": 1.08,
-      "speed": 1.11,
-      "delay": 0.014
-    },
-    "talk": {
-      "swing": 1.1,
-      "lift": 1.12,
-      "hands": 1.15,
-      "speed": 1.08,
-      "delay": 0.01
-    },
-    "move": {
-      "swing": 1.07,
-      "lift": 1.06,
-      "hands": 1,
-      "speed": 1.11,
-      "delay": 0.01
-    },
-    "play": {
-      "swing": 1.02,
-      "lift": 1.04,
-      "hands": 1,
-      "speed": 1.04,
-      "delay": 0.01
-    },
-    "eat": {
-      "swing": 1.09,
-      "lift": 0.98,
-      "hands": 1,
-      "speed": 1.06,
-      "delay": 0.012
-    },
-    "a077": {
-      "swing": 1,
-      "lift": 1,
-      "hands": 1,
-      "speed": 1.1,
-      "delay": 0.04
-    },
-    "a054": {
-      "swing": 0.89,
-      "lift": 0.91,
-      "hands": 0.95,
-      "speed": 1,
-      "delay": 0.035
-    }
-  }
+ "version":1,
+ "head":[0.50,0.150,0.329,0.15],
+ "eyes":[[0.398,0.208,0.055,0.025],[0.601,0.208,0.055,0.025]],
+ "hands":[[0.364,0.443,0.032,0.022],[0.636,0.443,0.032,0.022]],
+ "feet":[[0.43,0.951,0.053,0.046],[0.57,0.951,0.053,0.046]],
+ "mouth":[0.501,0.257,0.019,0.005],
+ "stage":"hands","manner":"bow","nature":"step","accent":"#B95A37",
+ "motions":{
+  "rest":{"swing":0.85,"lift":0.91,"hands":0.92,"speed":1.13,"delay":0.03},
+  "move":{"swing":0.91,"lift":0.94,"hands":0.96,"speed":1.02,"delay":0.026},
+  "work":{"swing":0.91,"lift":0.91,"hands":0.99,"speed":1.07,"delay":0.036},
+  "talk":{"swing":0.98,"lift":1,"hands":1.02,"speed":1.02,"delay":0.02},
+  "play":{"swing":0.98,"lift":0.95,"hands":0.96,"speed":1.01,"delay":0.03},
+  "eat":{"swing":0.91,"lift":0.9,"hands":0.96,"speed":1.06,"delay":0.03},
+  "a057":{"swing":0.85,"lift":0.97,"hands":0.94,"speed":1.05,"delay":0.035},
+  "a054":{"swing":0.83,"lift":0.85,"hands":0.9,"speed":1,"delay":0.034},
+  "a053":{"swing":0.94,"lift":0.9,"hands":0.95,"speed":1.08,"delay":0.031},
+  "a086":{"swing":0.9,"lift":0.98,"hands":0.98,"speed":1.1,"delay":0.022},
+  "a077":{"swing":0.97,"lift":0.99,"hands":0.91,"speed":0.97,"delay":0.02},
+  "a017":{"swing":0.86,"lift":0.83,"hands":0.99,"speed":1.11,"delay":0.042}
+ }
 }

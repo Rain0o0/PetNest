@@ -93,7 +93,7 @@ internal static partial class Press
             File.WriteAllText(Path.Combine(temp,"预览.html"),Preview.Html(report,clips));
             ct.ThrowIfCancellationRequested();
             Directory.Move(temp,final);
-            return report with {Folder=final,Applied=map,Binding=binding,Blinks=binding.Masks.Length==2};
+            return report with {Folder=final,Applied=map,Binding=binding,Blinks=binding.Blinks};
         }
         catch(AggregateException e) when(e.Flatten().InnerExceptions.Count>0)
         {System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(e.Flatten().InnerExceptions[0]).Throw();throw;}

@@ -3,6 +3,8 @@
     <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\..'))=/_/PetNest</PathMap>
   </PropertyGroup>
   <ItemGroup>
+    <FrameUnit Include="MarinePose;MarineCanvas;MarinePaint;IrisAtlas;IrisCanvas;IrisPose;IrisPaint"/>
+    <FrameUnit Include="CassiaBody;CassiaPose;CassiaPaint;CassiaBook;CassiaStage;CassiaReading;CassiaDesk;CassiaWriting;CassiaInstruments"/>
     <FrameUnit Include="Accents;Act;Anatomy;Blocking;BoxPlan;Cast;Cel;Deformer"/>
     <FrameUnit Include="DeskScene;Dining;EyeTrace;Eyelids;Flippers;Handheld;Inbetweens;Kit"/>
     <FrameUnit Include="Kitchen;Manner;Partner;Pattern;Plan;Playroom;Portrait;Press"/>
